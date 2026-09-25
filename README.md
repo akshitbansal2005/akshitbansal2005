@@ -21,6 +21,7 @@
 - Artificial Intelligence
 - Cloud Computing
 - Open Source
+- System Design
 
 🚀 Active Open Source Contributor
 
