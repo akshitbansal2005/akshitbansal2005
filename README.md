@@ -19,9 +19,9 @@ I build full-stack and real-time systems, and I practice algorithms until they f
 
 <table>
 <tr>
-<td><a href="https://github.com/YOUR_USERNAME/ai-finance-advisor"><img src="assets/card-finance.svg" alt="Finance Advisor" width="240"></a></td>
-<td><a href="https://github.com/YOUR_USERNAME/coding-battle"><img src="assets/card-battle.svg" alt="Coding Battle" width="240"></a></td>
-<td><a href="https://github.com/YOUR_USERNAME/online-auction"><img src="assets/card-auction.svg" alt="Auction" width="240"></a></td>
+<td><a href="https://github.com/akshitbansal2005/ai-finance-advisor"><img src="assets/card-finance.svg" alt="Finance Advisor" width="240"></a></td>
+<td><a href="https://github.com/akshitbansal2005/coding-battle"><img src="assets/card-battle.svg" alt="Coding Battle" width="240"></a></td>
+<td><a href="https://github.com/akshitbansal2005/online-auction"><img src="assets/card-auction.svg" alt="Auction" width="240"></a></td>
 <td><a href="https://github.com/pulls?q=is%3Apr+author%3AYOUR_USERNAME+is%3Amerged"><img src="assets/card-oss.svg" alt="Open Source" width="240"></a></td>
 </tr>
 </table>
@@ -40,7 +40,7 @@ I build full-stack and real-time systems, and I practice algorithms until they f
 
 </div>
 
-- Mentoring 50+ juniors in competitive programming at **Codex SIT**, and running DSA workshops for 100+ students at **GDSC**.
 - Codeforces **Pupil** (max 1216), LeetCode max rating **1618**.
-- Ranked 12th of 300+ in the Algo-University coding competition. Qualified for the Google Big-Code qualifier round. Team lead at Smart India Hackathon.
+- Ranked 12th of 300+ in the Algo-University coding competition.
+- Qualified for the Google Big-Code qualifier round. Team lead at Smart India Hackathon.
 - Open-source contributor: Ant Design, Canvas Editor, FinVeda, Hiring Portal, BuddyTrail.
