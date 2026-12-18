@@ -22,7 +22,7 @@ I build full-stack and real-time systems, and I practice algorithms until they f
 <td><a href="https://github.com/akshitbansal2005/Finance-Advisor"><img src="assets/card-finance.svg" alt="Finance Advisor" width="240"></a></td>
 <td><a href="https://github.com/akshitbansal2005/Coding-Battle-"><img src="assets/card-battle.svg" alt="Coding Battle" width="240"></a></td>
 <td><a href="https://github.com/akshitbansal2005/Online-Auction-System"><img src="assets/card-auction.svg" alt="Auction" width="240"></a></td>
-<td><a href="https://github.com/pulls?q=is%3Apr+author%3AYOUR_USERNAME+is%3Amerged"><img src="assets/card-oss.svg" alt="Open Source" width="240"></a></td>
+<td><a href="https://github.com/pulls?q=is%3Apr+author%3Aakshitbansal2005+is%3Amerged"><img src="assets/card-oss.svg" alt="Open Source" width="240"></a></td>
 </tr>
 </table>
 
