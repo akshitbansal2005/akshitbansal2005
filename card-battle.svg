@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+<rect x="0.5" y="0.5" width="239" height="149" rx="10" fill="#0a0d13" stroke="#1f2633"/>
+<g transform="translate(22,22)"><text x="0" y="30" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="30" font-weight="700" fill="#6aa4ff">&lt;/&gt;</text></g>
+<path d="M200 28l14-14m0 0h-10m10 0v10" fill="none" stroke="#6aa4ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="22" y="104" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#f2f5fa">Coding Battle</text>
+<text x="22" y="126" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8d97a8">Real-time 1v1 duels with ELO matchmaking.</text></svg>

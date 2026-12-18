@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 150" width="240" height="150">
+<rect x="0.5" y="0.5" width="239" height="149" rx="10" fill="#0a0d13" stroke="#1f2633"/>
+<g transform="translate(22,22)"><rect x="0" y="22" width="9" height="14" fill="#f2b04a"/><rect x="13" y="12" width="9" height="24" fill="#f2b04a"/><rect x="26" y="0" width="9" height="36" fill="#f2b04a"/></g>
+<path d="M200 28l14-14m0 0h-10m10 0v10" fill="none" stroke="#f2b04a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="22" y="104" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="22" font-weight="600" fill="#f2f5fa">Finance Advisor</text>
+<text x="22" y="126" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" font-size="12.5" fill="#8d97a8">AI portfolio health, scored 0 to 100.</text></svg>
