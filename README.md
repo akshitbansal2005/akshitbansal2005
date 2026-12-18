@@ -9,9 +9,9 @@ I build full-stack and real-time systems, and I practice algorithms until they f
 
 <p>
 <a href="https://YOUR_PORTFOLIO_URL"><b>Portfolio</b></a> &nbsp;·&nbsp;
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><b>LinkedIn</b></a> &nbsp;·&nbsp;
-<a href="https://leetcode.com/u/YOUR_LEETCODE"><b>LeetCode</b></a> &nbsp;·&nbsp;
-<a href="https://codeforces.com/profile/YOUR_CODEFORCES"><b>Codeforces</b></a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/https://www.linkedin.com/in/akshit-bansal-a05247232/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+<a href="https://leetcode.com/u/AB0103"><b>LeetCode</b></a> &nbsp;·&nbsp;
+<a href="https://codeforces.com/profile/akshitbansal72"><b>Codeforces</b></a> &nbsp;·&nbsp;
 <a href="mailto:Akshitbansal.workspace@gmail.com"><b>Email</b></a>
 </p>
 
