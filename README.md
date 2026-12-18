@@ -1,124 +1,46 @@
-<!-- Header Typing Animation -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=500&color=00F7FF&center=true&vCenter=true&width=700&lines=Hey+there!+👋;I'm+Akshit+Bansal;Software+Developer;Competitive+Programmer;Open-Source+Contributor;Building+Cool+Things+Everyday)](https://git.io/typing-svg)
+<div align="center">
 
----
+<img src="assets/banner.svg" alt="Akshit Bansal" width="100%">
 
-<!-- Profile Views -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=akshitbansal2005&label=Profile%20Views&color=0e75b6&style=flat" />
+<p>
+B.Tech student at Symbiosis Institute of Technology, Pune.<br>
+I build full-stack and real-time systems, and I practice algorithms until they feel boring.
 </p>
 
----
-
-# 👋 About Me
-
-🎓 B.Tech Electronics & Telecommunication Engineering Student
-
-💻 Passionate Software Developer with an interest in building scalable web applications and AI-powered solutions.
-
-🌱 Currently exploring
-- Full-Stack Development
-- Artificial Intelligence
-- Cloud Computing
-- Open Source
-- System Design
-
-🚀 Active Open Source Contributor
-
-⚡ I enjoy solving challenging problems, learning new technologies, and contributing to meaningful projects.
-
-> *"First, solve the problem. Then, write the code."* — John Johnson
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-<a href="mailto:Akshitbansal.workspace@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/in/akshit-bansal-a05247232/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://leetcode.com/AB0103">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://codeforces.com/profile/akshitbansal72" target="_blank">
-  <img src="https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white" />
-</a>
-
-<a href="https://github.com/akshitbansal2005">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://portfolio-one-blue-22.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
+<p>
+<a href="https://YOUR_PORTFOLIO_URL"><b>Portfolio</b></a> &nbsp;·&nbsp;
+<a href="https://linkedin.com/in/YOUR_LINKEDIN"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+<a href="https://leetcode.com/u/YOUR_LEETCODE"><b>LeetCode</b></a> &nbsp;·&nbsp;
+<a href="https://codeforces.com/profile/YOUR_CODEFORCES"><b>Codeforces</b></a> &nbsp;·&nbsp;
+<a href="mailto:Akshitbansal.workspace@gmail.com"><b>Email</b></a>
 </p>
 
----
+<img src="assets/div-work.svg" alt="Selected work" width="100%">
 
-# ⚒️ Tech Stack
+<table>
+<tr>
+<td><a href="https://github.com/YOUR_USERNAME/ai-finance-advisor"><img src="assets/card-finance.svg" alt="Finance Advisor" width="240"></a></td>
+<td><a href="https://github.com/YOUR_USERNAME/coding-battle"><img src="assets/card-battle.svg" alt="Coding Battle" width="240"></a></td>
+<td><a href="https://github.com/YOUR_USERNAME/online-auction"><img src="assets/card-auction.svg" alt="Auction" width="240"></a></td>
+<td><a href="https://github.com/pulls?q=is%3Apr+author%3AYOUR_USERNAME+is%3Amerged"><img src="assets/card-oss.svg" alt="Open Source" width="240"></a></td>
+</tr>
+</table>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=c,cpp,python,javascript,bash,html,css,react,nextjs,tailwind,bootstrap,nodejs,express,mongodb,postgresql,mysql,git,github,linux,ubuntu,docker,vscode,figma,netlify,arduino&perline=13"/>
-</p>
+<sub>
+<b>Finance Advisor</b>: MERN, OpenAI, offline fallback engine &nbsp;|&nbsp;
+<b>Coding Battle</b>: Next.js, Socket.IO, Monaco, Gemini coach &nbsp;|&nbsp;
+<b>Auction</b>: MERN, Redux Toolkit, TanStack Query, JWT
+</sub>
 
----
+<img src="assets/div-stack.svg" alt="Stack" width="100%">
 
-# 📚 Currently Learning
+<img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,react,nextjs,tailwind,bootstrap,nodejs,express,mongodb,mysql,git,github,linux,ubuntu,vercel,netlify&perline=10&theme=dark" alt="Tech stack">
 
-<p align="center">
+<img src="assets/div-about.svg" alt="Now" width="100%">
 
-<img src="https://img.shields.io/badge/System%20Design-0D1117?style=for-the-badge&logo=bookstack"/>
+</div>
 
-<img src="https://img.shields.io/badge/Cloud%20Computing-0D1117?style=for-the-badge&logo=icloud"/>
-
-<img src="https://img.shields.io/badge/AI%20Applications-0D1117?style=for-the-badge&logo=openai"/>
-
-<img src="https://img.shields.io/badge/Backend%20Architecture-0D1117?style=for-the-badge"/>
-
-</p>
-
----
-
-# 🏆 Highlights
-
-🌟 Open Source Contributor - GirlScript Summer of Code
-
-💙 Microsoft Learn Student Ambassador
-
-🏆 Qualified Google Big Code Competition Qualifier
-
-🥇 Top 12 among 300+ participants in AlgoUniversity Coding Competition
-
-📜 Cisco Networking Essentials Certified
-
-📜 Nutanix Certified
-
----
-
-# 📊 Contribution Graph
-
-[![Akshit's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=akshitbansal2005&theme=tokyo-night&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
----
-
-# 💬 Quote
-
-<p align="center">
-
-<i>"Consistency beats intensity. Build something every day."</i>
-
-</p>
-
----
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=footer"/>
-
-</p>
+- Mentoring 50+ juniors in competitive programming at **Codex SIT**, and running DSA workshops for 100+ students at **GDSC**.
+- Codeforces **Pupil** (max 1216), LeetCode max rating **1618**.
+- Ranked 12th of 300+ in the Algo-University coding competition. Qualified for the Google Big-Code qualifier round. Team lead at Smart India Hackathon.
+- Open-source contributor: Ant Design, Canvas Editor, FinVeda, Hiring Portal, BuddyTrail.
