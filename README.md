@@ -42,5 +42,6 @@ I build full-stack and real-time systems, and I practice algorithms until they f
 
 - Codeforces **Pupil** (max 1216), LeetCode max rating **1618**.
 - Ranked 12th of 300+ in the Algo-University coding competition.
-- Qualified for the Google Big-Code qualifier round. Team lead at Smart India Hackathon.
+- Qualified for the Google Big-Code qualifier round.
+- Team lead at Smart India Hackathon.
 - Open-source contributor: Ant Design, Canvas Editor, FinVeda, Hiring Portal, BuddyTrail.
